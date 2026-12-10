@@ -11,6 +11,82 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Estilos específicos para esta landing page (animaciones y banner) -->
+    <style>
+        /* Animaciones del Hero */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .anim-fade-up { animation: fadeInUp 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; opacity: 0; }
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.5s; }
+        .delay-3 { animation-delay: 0.8s; }
+
+        /* Texto brillante animado para el título principal */
+        .texto-brillo {
+            background: linear-gradient(90deg, #B68A45, #F4EBDD, #B68A45);
+            background-size: 200% auto;
+            color: #000;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: brillo 3s linear infinite;
+        }
+        @keyframes brillo {
+            to { background-position: 200% center; }
+        }
+
+        /* Banner Flotante de WhatsApp */
+        .whatsapp-banner-flotante {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(90deg, #163A2A 0%, #25D366 100%);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px 20px;
+            text-decoration: none;
+            z-index: 9999;
+            box-shadow: 0 -5px 25px rgba(0,0,0,0.4);
+            font-family: var(--font-textos);
+            font-weight: 600;
+            transition: transform 0.3s ease, background 0.3s ease;
+            border-top: 2px solid var(--oro-terrenal);
+        }
+        .whatsapp-banner-flotante:hover {
+            transform: translateY(-3px);
+            background: linear-gradient(90deg, #1F4A36 0%, #20b858 100%);
+            color: white;
+        }
+        .whatsapp-banner-icono {
+            margin-right: 12px;
+            display: flex;
+            align-items: center;
+        }
+        .whatsapp-banner-icono svg {
+            width: 28px;
+            height: 28px;
+            fill: white;
+        }
+        .whatsapp-banner-texto {
+            text-align: left;
+            line-height: 1.2;
+        }
+        .whatsapp-banner-texto span {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+        @media (max-width: 768px) {
+            .whatsapp-banner-flotante { padding: 12px 15px; }
+            .whatsapp-banner-texto span { font-size: 0.7rem; }
+        }
+    </style>
 </head>
 <body>
 
@@ -20,22 +96,25 @@
     <div id="contenidoPrincipal" class="contenido-principal">
 
         <!-- SECCIÓN 1: HERO DE AGRADECIMIENTO -->
-        <header class="hero" style="height: 100vh; min-height: 100vh; background: linear-gradient(to bottom, rgba(24, 32, 27, 0.7) 0%, rgba(22, 58, 42, 0.9) 100%), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1000&auto=format&fit=crop') center/cover no-repeat;">
-            <div class="hero-content" style="justify-content: center; align-items: center; text-align: center;">
-                <div class="logo-container" style="margin-bottom: 20px;">
+        <header class="hero" style="height: 100vh; min-height: 100vh; background: linear-gradient(to bottom, rgba(24, 32, 27, 0.85) 0%, rgba(22, 58, 42, 0.95) 100%), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1000&auto=format&fit=crop') center/cover no-repeat;">
+            <div class="hero-content" style="justify-content: center; align-items: center; text-align: center; display: flex; flex-direction: column;">
+                
+                <div class="logo-container anim-fade-up delay-1" style="margin-bottom: 20px;">
                     <img src="assets/img/logos/logo-huellas.png" alt="HUELLAS Hacienda Trail Run" class="logo-oficial" style="max-width: 300px;">
                 </div>
 
-                <h1 style="font-family: var(--font-titulos); font-size: 4rem; color: var(--oro-terrenal); margin-bottom: 10px; line-height: 1;">¡SOLD OUT!</h1>
-                <h2 style="font-family: var(--font-textos); font-size: 1.2rem; color: var(--marfil-sendero); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 30px;">100% VENDIDO</h2>
+                <h1 class="texto-brillo anim-fade-up delay-2" style="font-family: var(--font-titulos); font-size: 4.5rem; margin-bottom: 5px; line-height: 1; font-weight: 700;">¡SOLD OUT!</h1>
+                
+                <h2 class="anim-fade-up delay-2" style="font-family: var(--font-textos); font-size: 1.1rem; color: var(--marfil-sendero); letter-spacing: 5px; text-transform: uppercase; margin-bottom: 30px; border-bottom: 1px solid var(--oro-terrenal); padding-bottom: 15px;">100% VENDIDO</h2>
 
-                <p style="font-size: 1.1rem; color: var(--marfil-sendero); max-width: 600px; margin-bottom: 30px; line-height: 1.6;">
+                <p class="anim-fade-up delay-3" style="font-size: 1.15rem; color: var(--marfil-sendero); max-width: 650px; margin-bottom: 30px; line-height: 1.8; font-weight: 300;">
                     Queremos agradecer de todo corazón a cada persona que confió en este proyecto y agotó las inscripciones en tiempo récord. 
                     Gracias a nuestros patrocinadores, clubes y a toda la comunidad por hacer posible que <strong>Huellas Hacienda Trail Run</strong> sea una realidad. 
-                    ¡Nos vemos el 20 de diciembre para dejar huella juntos!
+                    <br><br>
+                    <span style="color: var(--oro-terrenal); font-style: italic; font-family: var(--font-titulos); font-size: 1.4rem;">¡Nos vemos el 20 de diciembre para dejar huella juntos!</span>
                 </p>
 
-                <div class="date-badge" style="margin-bottom: 30px;">20 DIC 2026 · LA HACIENDA PARK</div>
+                <div class="date-badge anim-fade-up delay-3" style="margin-bottom: 30px; font-size: 1.1rem; padding: 12px 30px;">20 DIC 2026 · LA HACIENDA PARK</div>
             </div>
         </header>
 
@@ -43,7 +122,9 @@
         <section class="sponsors">
             <div class="container">
                 <h2 class="section-title light">GRACIAS A NUESTROS PATROCINADORES</h2>
-                <p class="section-subtitle">Sin ustedes, este sueño no sería posible.</p>
+                <p class="section-subtitle" style="max-width: 700px; margin-bottom: 40px; font-size: 1rem; line-height: 1.6;">
+                    Su confianza y respaldo fueron el motor que impulsó este evento. Gracias por creer en el deporte, en la naturaleza y en nuestra visión de dejar una huella imborrable en cada participante.
+                </p>
 
                 <div class="sponsors-grid">
                     <!-- Patrocinadores Principales -->
@@ -125,7 +206,9 @@
         <section class="seleccion-club" style="padding: 80px 20px;">
             <div class="container">
                 <h2 class="section-title light">GRACIAS A NUESTROS CLUBES</h2>
-                <p class="section-subtitle">Comunidades que se suman y dejan huella.</p>
+                <p class="section-subtitle" style="max-width: 700px; margin-bottom: 40px; font-size: 1rem; line-height: 1.6;">
+                    A todas las comunidades y clubes de corredores: gracias por movilizar a sus equipos, por contagiar su pasión y por ser parte fundamental de esta gran familia que hoy hace historia con un rotundo "Sold Out".
+                </p>
 
                 <div class="clubes-grid" id="clubesGrid">
                     <!-- Clubes -->
@@ -222,7 +305,7 @@
         </section>
 
         <!-- FOOTER -->
-        <footer>
+        <footer style="padding-bottom: 100px;"> <!-- Espacio extra abajo para que el banner no tape el footer -->
             <div class="container">
                 <div class="footer-brand">
                     <p class="footer-logo">HUELLAS</p>
@@ -241,12 +324,18 @@
             </div>
         </footer>
 
-        <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+        <!-- BANNER FLOTANTE DE WHATSAPP (Reemplaza al botón circular) -->
         <a href="https://wa.me/18492205138?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20HUELLAS%20Hacienda%20Trail%20Run" 
-           class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-            </svg>
+           class="whatsapp-banner-flotante" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+            <div class="whatsapp-banner-icono">
+                <svg viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+            </div>
+            <div class="whatsapp-banner-texto">
+                ¿Tienes dudas o quieres más información?
+                <span>Escríbenos directamente a nuestro WhatsApp aquí</span>
+            </div>
         </a>
 
     </div>
