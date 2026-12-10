@@ -23,44 +23,31 @@
         .delay-2 { animation-delay: 0.4s; }
         .delay-3 { animation-delay: 0.6s; }
 
-        /* SOLD OUT en Rojo con Borde Iluminado */
+        /* SOLD OUT: Rojo con Borde Iluminado (Corregido) */
         .titulo-soldout {
-            font-family: var(--font-titulos);
-            font-size: 5.5rem;
+            font-family: var(--font-textos); /* Usamos Montserrat para que sea más grueso */
+            font-size: 6rem;
             margin-bottom: 5px;
             line-height: 1;
-            font-weight: 700;
-            color: #D32F2F; /* Rojo vibrante */
+            font-weight: 900;
+            color: #E53935; /* Rojo brillante */
             text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 3px;
             
-            /* Efecto de borde iluminado y sombra */
-            text-shadow: 
-                0 0 5px rgba(211, 47, 47, 0.6),
-                0 0 15px rgba(211, 47, 47, 0.8),
-                0 0 30px rgba(211, 47, 47, 1),
-                0 0 50px rgba(211, 47, 47, 0.5),
-                0 0 10px var(--oro-terrenal); /* Toque dorado */
+            /* Borde de la letra (dorado para contraste) */
+            -webkit-text-stroke: 2px var(--oro-terrenal);
             
-            /* Animación de pulso de luz */
-            animation: brilloRojo 2.5s ease-in-out infinite alternate;
+            /* Resplandor exterior rojo */
+            filter: drop-shadow(0 0 10px rgba(229, 57, 53, 0.8))
+                    drop-shadow(0 0 25px rgba(229, 57, 53, 0.6));
+            
+            /* Animación de pulso */
+            animation: pulseSoldOut 2s infinite alternate;
         }
 
-        @keyframes brilloRojo {
-            0% { 
-                text-shadow: 
-                    0 0 5px rgba(211, 47, 47, 0.4),
-                    0 0 15px rgba(211, 47, 47, 0.6),
-                    0 0 25px rgba(211, 47, 47, 0.8),
-                    0 0 10px var(--oro-terrenal);
-            }
-            100% { 
-                text-shadow: 
-                    0 0 10px rgba(211, 47, 47, 0.8),
-                    0 0 25px rgba(211, 47, 47, 1),
-                    0 0 50px rgba(211, 47, 47, 1),
-                    0 0 15px var(--oro-terrenal);
-            }
+        @keyframes pulseSoldOut {
+            0% { transform: scale(1); filter: drop-shadow(0 0 10px rgba(229, 57, 53, 0.6)) drop-shadow(0 0 20px rgba(229, 57, 53, 0.4)); }
+            100% { transform: scale(1.05); filter: drop-shadow(0 0 20px rgba(229, 57, 53, 1)) drop-shadow(0 0 40px rgba(229, 57, 53, 0.8)); }
         }
 
         /* Badge 100% Vendido */
@@ -75,15 +62,9 @@
             padding: 10px 25px;
             border-radius: 30px;
             border: 2px solid var(--oro-terrenal);
-            margin-bottom: 20px;
+            margin-bottom: 25px;
             box-shadow: 0 4px 15px rgba(116, 31, 44, 0.5);
             text-transform: uppercase;
-            animation: pulseBadge 2s infinite;
-        }
-        @keyframes pulseBadge {
-            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(182, 138, 69, 0.7); }
-            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(182, 138, 69, 0); }
-            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(182, 138, 69, 0); }
         }
 
         /* Banner Flotante de WhatsApp */
@@ -119,7 +100,6 @@
             100% { box-shadow: 0 -5px 20px rgba(37, 211, 102, 0.4); }
         }
 
-        /* Ícono de WhatsApp más grande y brillante */
         .whatsapp-banner-icono {
             margin-right: 15px;
             display: flex;
@@ -156,14 +136,15 @@
             margin-top: 3px;
         }
 
-        /* Ajustes específicos para celulares (Responsive) */
+        /* Ajustes Responsive */
         @media (max-width: 768px) {
             .hero-content {
                 padding-top: 40px !important;
                 padding-bottom: 40px !important;
             }
             .titulo-soldout {
-                font-size: 3.8rem !important; /* Ajuste del SOLD OUT en móvil */
+                font-size: 4rem !important; /* Más pequeño en móvil */
+                -webkit-text-stroke: 1px var(--oro-terrenal); /* Borde más fino */
             }
             .hero-content p {
                 font-size: 1rem !important;
@@ -215,7 +196,7 @@
                     <img src="assets/img/logos/logo-huellas.png" alt="HUELLAS Hacienda Trail Run" class="logo-oficial" style="max-width: 250px;">
                 </div>
 
-                <!-- Título SOLD OUT Modificado -->
+                <!-- Título SOLD OUT Corregido -->
                 <h1 class="titulo-soldout anim-fade-up delay-2">¡SOLD OUT!</h1>
                 
                 <!-- Etiqueta 100% Vendido -->
