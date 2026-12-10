@@ -26,7 +26,7 @@
         /* SOLD OUT: Enorme, Rojo y Brillante */
         .titulo-soldout {
             font-family: 'Montserrat', sans-serif !important;
-            font-size: 7rem !important; /* Tamaño gigante */
+            font-size: 7.5rem !important; /* Tamaño gigante */
             line-height: 1 !important;
             font-weight: 900 !important;
             text-transform: uppercase !important;
@@ -47,20 +47,20 @@
             display: block !important;
         }
 
-        /* Badge 100% Vendido */
+        /* Badge BOLETAS AGOTADAS */
         .badge-soldout {
             display: inline-block;
             background-color: var(--vino-tierra);
             color: var(--marfil-sendero);
             font-family: var(--font-textos);
-            font-size: 1.2rem;
+            font-size: 1.4rem; /* Un poco más grande */
             font-weight: 700;
-            letter-spacing: 3px;
-            padding: 10px 25px;
+            letter-spacing: 4px;
+            padding: 12px 30px;
             border-radius: 30px;
             border: 2px solid var(--oro-terrenal);
             margin-bottom: 30px;
-            box-shadow: 0 4px 15px rgba(116, 31, 44, 0.5);
+            box-shadow: 0 4px 15px rgba(116, 31, 44, 0.6);
             text-transform: uppercase;
         }
 
@@ -142,13 +142,14 @@
             .titulo-soldout {
                 font-size: 4.5rem !important; /* Tamaño adaptado para móvil */
             }
+            .badge-soldout {
+                font-size: 1.1rem;
+                padding: 10px 20px;
+                letter-spacing: 2px;
+            }
             .hero-content p {
                 font-size: 1rem !important;
                 padding: 0 15px;
-            }
-            .badge-soldout {
-                font-size: 1rem;
-                padding: 8px 20px;
             }
             .date-badge {
                 font-size: 0.9rem !important;
@@ -195,8 +196,8 @@
                 <!-- TÍTULO SOLD OUT GIGANTE -->
                 <h1 class="titulo-soldout anim-fade-up delay-2">¡SOLD OUT!</h1>
                 
-                <!-- Etiqueta 100% Vendido -->
-                <div class="badge-soldout anim-fade-up delay-2">100% VENDIDO</div>
+                <!-- Etiqueta BOLETAS AGOTADAS -->
+                <div class="badge-soldout anim-fade-up delay-2">BOLETAS AGOTADAS</div>
 
                 <p class="anim-fade-up delay-3" style="font-size: 1.15rem; color: var(--marfil-sendero); max-width: 650px; margin-bottom: 30px; line-height: 1.8; font-weight: 300;">
                     Queremos agradecer de todo corazón a cada persona que confió en este proyecto y agotó las inscripciones en tiempo récord. 
