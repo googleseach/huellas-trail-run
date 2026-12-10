@@ -47,7 +47,7 @@
             100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(182, 138, 69, 0); }
         }
 
-        /* Banner Flotante de WhatsApp con animación de latido */
+        /* Banner Flotante de WhatsApp */
         .whatsapp-banner-flotante {
             position: fixed;
             bottom: 0;
@@ -64,43 +64,61 @@
             font-family: var(--font-textos);
             font-weight: 600;
             border-top: 2px solid var(--oro-terrenal);
-            animation: latido 2s infinite;
+            animation: latidoFondo 2s infinite;
             transition: background 0.3s ease;
         }
         .whatsapp-banner-flotante:hover {
             background: linear-gradient(90deg, #1F4A36 0%, #20b858 100%);
             color: white;
-            animation: none; /* Se detiene al pasar el mouse */
+            animation: none;
             transform: scale(1.02);
         }
         
-        /* Animación del latido */
-        @keyframes latido {
-            0% { box-shadow: 0 -5px 20px rgba(37, 211, 102, 0.4); transform: scale(1); }
-            50% { box-shadow: 0 -5px 35px rgba(37, 211, 102, 0.8); transform: scale(1.02); }
-            100% { box-shadow: 0 -5px 20px rgba(37, 211, 102, 0.4); transform: scale(1); }
+        /* Animación de fondo del banner */
+        @keyframes latidoFondo {
+            0% { box-shadow: 0 -5px 20px rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 -5px 35px rgba(37, 211, 102, 0.8); }
+            100% { box-shadow: 0 -5px 20px rgba(37, 211, 102, 0.4); }
         }
 
+        /* Ícono de WhatsApp más grande y brillante */
         .whatsapp-banner-icono {
-            margin-right: 12px;
+            margin-right: 15px;
             display: flex;
             align-items: center;
+            justify-content: center;
+            /* Animación propia para el ícono */
+            animation: latidoIcono 2s infinite;
         }
+        
         .whatsapp-banner-icono svg {
-            width: 32px;
-            height: 32px;
+            width: 45px; /* Tamaño aumentado */
+            height: 45px;
             fill: white;
+            /* Resplandor blanco y verde */
+            filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.8)) 
+                    drop-shadow(0 0 15px rgba(37, 211, 102, 0.9));
+            transition: transform 0.3s ease;
         }
+
+        /* Latido exclusivo para el ícono */
+        @keyframes latidoIcono {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); } /* Crece un 15% */
+            100% { transform: scale(1); }
+        }
+
         .whatsapp-banner-texto {
             text-align: left;
             line-height: 1.3;
-            font-size: 0.95rem;
+            font-size: 1rem;
         }
         .whatsapp-banner-texto span {
             display: block;
-            font-size: 0.75rem;
+            font-size: 0.8rem;
             font-weight: 400;
-            opacity: 0.9;
+            opacity: 0.95;
+            margin-top: 3px;
         }
 
         /* Ajustes específicos para celulares (Responsive) */
@@ -110,10 +128,10 @@
                 padding-bottom: 40px !important;
             }
             .hero-content h1 {
-                font-size: 3.5rem !important; /* Título un poco más pequeño */
+                font-size: 3.5rem !important;
             }
             .hero-content p {
-                font-size: 1rem !important; /* Texto de agradecimiento más legible */
+                font-size: 1rem !important;
                 padding: 0 15px;
             }
             .badge-soldout {
@@ -128,22 +146,24 @@
                 padding: 12px 15px;
             }
             .whatsapp-banner-icono svg {
-                width: 26px;
-                height: 26px;
+                width: 38px; /* Tamaño ajustado para celular */
+                height: 38px;
+            }
+            .whatsapp-banner-icono {
+                margin-right: 12px;
             }
             .whatsapp-banner-texto {
-                font-size: 0.85rem;
+                font-size: 0.9rem;
             }
             .whatsapp-banner-texto span {
-                font-size: 0.65rem;
+                font-size: 0.7rem;
             }
-            /* Ajustar el espaciado de los textos de patrocinadores/clubes en móvil */
             .section-subtitle {
                 font-size: 0.9rem !important;
                 padding: 0 15px;
             }
             footer {
-                padding-bottom: 110px !important; /* Espacio para que el banner no tape el texto */
+                padding-bottom: 120px !important; /* Más espacio por el ícono más grande */
             }
         }
     </style>
