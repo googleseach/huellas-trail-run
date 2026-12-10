@@ -8,7 +8,7 @@
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700;900&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="css/styles.css">
     
@@ -23,31 +23,28 @@
         .delay-2 { animation-delay: 0.4s; }
         .delay-3 { animation-delay: 0.6s; }
 
-        /* SOLD OUT: Rojo con Borde Iluminado (Corregido) */
+        /* SOLD OUT: Enorme, Rojo y Brillante */
         .titulo-soldout {
-            font-family: var(--font-textos); /* Usamos Montserrat para que sea más grueso */
-            font-size: 6rem;
-            margin-bottom: 5px;
-            line-height: 1;
-            font-weight: 900;
-            color: #E53935; /* Rojo brillante */
-            text-transform: uppercase;
-            letter-spacing: 3px;
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 7rem !important; /* Tamaño gigante */
+            line-height: 1 !important;
+            font-weight: 900 !important;
+            text-transform: uppercase !important;
+            letter-spacing: 2px !important;
             
-            /* Borde de la letra (dorado para contraste) */
-            -webkit-text-stroke: 2px var(--oro-terrenal);
+            /* Degradado rojo para el texto */
+            background: linear-gradient(to bottom, #FF5252, #B71C1C) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            background-clip: text !important;
             
-            /* Resplandor exterior rojo */
-            filter: drop-shadow(0 0 10px rgba(229, 57, 53, 0.8))
-                    drop-shadow(0 0 25px rgba(229, 57, 53, 0.6));
+            /* Resplandor rojo exterior */
+            filter: drop-shadow(0 0 15px rgba(229, 57, 53, 0.9))
+                    drop-shadow(0 0 35px rgba(229, 57, 53, 0.6)) !important;
             
-            /* Animación de pulso */
-            animation: pulseSoldOut 2s infinite alternate;
-        }
-
-        @keyframes pulseSoldOut {
-            0% { transform: scale(1); filter: drop-shadow(0 0 10px rgba(229, 57, 53, 0.6)) drop-shadow(0 0 20px rgba(229, 57, 53, 0.4)); }
-            100% { transform: scale(1.05); filter: drop-shadow(0 0 20px rgba(229, 57, 53, 1)) drop-shadow(0 0 40px rgba(229, 57, 53, 0.8)); }
+            margin-top: 10px !important;
+            margin-bottom: 15px !important;
+            display: block !important;
         }
 
         /* Badge 100% Vendido */
@@ -62,7 +59,7 @@
             padding: 10px 25px;
             border-radius: 30px;
             border: 2px solid var(--oro-terrenal);
-            margin-bottom: 25px;
+            margin-bottom: 30px;
             box-shadow: 0 4px 15px rgba(116, 31, 44, 0.5);
             text-transform: uppercase;
         }
@@ -136,15 +133,14 @@
             margin-top: 3px;
         }
 
-        /* Ajustes Responsive */
+        /* Ajustes Responsive para celulares */
         @media (max-width: 768px) {
             .hero-content {
                 padding-top: 40px !important;
                 padding-bottom: 40px !important;
             }
             .titulo-soldout {
-                font-size: 4rem !important; /* Más pequeño en móvil */
-                -webkit-text-stroke: 1px var(--oro-terrenal); /* Borde más fino */
+                font-size: 4.5rem !important; /* Tamaño adaptado para móvil */
             }
             .hero-content p {
                 font-size: 1rem !important;
@@ -196,7 +192,7 @@
                     <img src="assets/img/logos/logo-huellas.png" alt="HUELLAS Hacienda Trail Run" class="logo-oficial" style="max-width: 250px;">
                 </div>
 
-                <!-- Título SOLD OUT Corregido -->
+                <!-- TÍTULO SOLD OUT GIGANTE -->
                 <h1 class="titulo-soldout anim-fade-up delay-2">¡SOLD OUT!</h1>
                 
                 <!-- Etiqueta 100% Vendido -->
