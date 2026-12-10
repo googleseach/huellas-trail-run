@@ -23,10 +23,18 @@
         .delay-2 { animation-delay: 0.4s; }
         .delay-3 { animation-delay: 0.6s; }
 
+        /* Ajuste del Hero para que no se corte el logo */
+        .hero {
+            height: auto !important; /* Quitamos el 100vh fijo */
+            min-height: 100vh !important; /* Le decimos que mínimo ocupe toda la pantalla */
+            padding-top: 80px !important; /* Espacio arriba para el logo */
+            padding-bottom: 80px !important; /* Espacio abajo */
+        }
+
         /* SOLD OUT: Enorme, Rojo y Brillante */
         .titulo-soldout {
             font-family: 'Montserrat', sans-serif !important;
-            font-size: 7.5rem !important; /* Tamaño gigante */
+            font-size: 7rem !important; /* Tamaño gigante */
             line-height: 1 !important;
             font-weight: 900 !important;
             text-transform: uppercase !important;
@@ -53,7 +61,7 @@
             background-color: var(--vino-tierra);
             color: var(--marfil-sendero);
             font-family: var(--font-textos);
-            font-size: 1.4rem; /* Un poco más grande */
+            font-size: 1.4rem;
             font-weight: 700;
             letter-spacing: 4px;
             padding: 12px 30px;
@@ -135,12 +143,12 @@
 
         /* Ajustes Responsive para celulares */
         @media (max-width: 768px) {
-            .hero-content {
-                padding-top: 40px !important;
-                padding-bottom: 40px !important;
+            .hero {
+                padding-top: 60px !important;
+                padding-bottom: 60px !important;
             }
             .titulo-soldout {
-                font-size: 4.5rem !important; /* Tamaño adaptado para móvil */
+                font-size: 4rem !important; /* Tamaño adaptado para móvil */
             }
             .badge-soldout {
                 font-size: 1.1rem;
@@ -186,11 +194,11 @@
     <div id="contenidoPrincipal" class="contenido-principal">
 
         <!-- SECCIÓN 1: HERO DE AGRADECIMIENTO -->
-        <header class="hero" style="height: 100vh; min-height: 100vh; background: linear-gradient(to bottom, rgba(24, 32, 27, 0.85) 0%, rgba(22, 58, 42, 0.95) 100%), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1000&auto=format&fit=crop') center/cover no-repeat;">
+        <header class="hero" style="background: linear-gradient(to bottom, rgba(24, 32, 27, 0.85) 0%, rgba(22, 58, 42, 0.95) 100%), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1000&auto=format&fit=crop') center/cover no-repeat;">
             <div class="hero-content" style="justify-content: center; align-items: center; text-align: center; display: flex; flex-direction: column;">
                 
-                <div class="logo-container anim-fade-up delay-1" style="margin-bottom: 20px;">
-                    <img src="assets/img/logos/logo-huellas.png" alt="HUELLAS Hacienda Trail Run" class="logo-oficial" style="max-width: 250px;">
+                <div class="logo-container anim-fade-up delay-1" style="margin-bottom: 30px;">
+                    <img src="assets/img/logos/logo-huellas.png" alt="HUELLAS Hacienda Trail Run" class="logo-oficial" style="max-width: 280px;">
                 </div>
 
                 <!-- TÍTULO SOLD OUT GIGANTE -->
