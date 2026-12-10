@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HUELLAS | Hacienda Trail Run - 20 DIC 2026</title>
-    <meta name="description" content="Más que una carrera, un camino que deja huella. 5K y 10K en La Hacienda Park, Higuey. 20 de diciembre 2026.">
+    <title>¡Gracias! | HUELLAS Hacienda Trail Run - SOLD OUT</title>
+    <meta name="description" content="¡Inscripciones agotadas! Gracias por el apoyo. Nos vemos el 20 de diciembre en La Hacienda Park.">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,185 +15,38 @@
 <body>
 
     <!-- =========================================
-         PANTALLA DE BIENVENIDA (SPLASH SCREEN)
+         CONTENIDO PRINCIPAL (LANDING DE AGRADECIMIENTO)
          ========================================= -->
-    <div id="splashScreen" class="splash-screen">
-        <div class="splash-overlay"></div>
-        
-        <div class="splash-content">
-            <div class="splash-logo-top">
-                <p class="splash-brand">HUELLAS</p>
-                <p class="splash-descriptor">HACIENDA TRAIL RUN</p>
-            </div>
+    <div id="contenidoPrincipal" class="contenido-principal">
 
-            <div class="splash-video-wrapper">
-                <div class="splash-video-frame" id="videoFrame">
-                    <iframe 
-                        id="splashVideo"
-                        src="https://www.youtube.com/embed/QmLW-COKVxo?rel=0&modestbranding=1&playsinline=1&autoplay=0"
-                        title="HUELLAS Hacienda Trail Run - Video Oficial"
-                        frameborder="0"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        allowfullscreen
-                        loading="eager">
-                    </iframe>
-                </div>
-            </div>
-
-            <div class="splash-bottom">
-                <button id="btnEntrar" class="btn-entrar">
-                    <span>ENTRAR A HUELLAS</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="5" y1="12" x2="19" y2="12"></line>
-                        <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                </button>
-                <p class="splash-tagline">"Más que una carrera, un camino que deja huella."</p>
-            </div>
-        </div>
-    </div>
-
-    <!-- =========================================
-         CONTENIDO PRINCIPAL DE LA PÁGINA
-         ========================================= -->
-    <div id="contenidoPrincipal" class="contenido-principal oculto">
-
-        <!-- =========================================
-             SECCIÓN 1: HERO
-             ========================================= -->
-        <header class="hero">
-            <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <div class="hero-top">
-                    <div class="logo-container">
-                        <img src="assets/img/logos/logo-huellas.png" alt="HUELLAS Hacienda Trail Run" class="logo-oficial">
-                    </div>
+        <!-- SECCIÓN 1: HERO DE AGRADECIMIENTO -->
+        <header class="hero" style="height: 100vh; min-height: 100vh; background: linear-gradient(to bottom, rgba(24, 32, 27, 0.7) 0%, rgba(22, 58, 42, 0.9) 100%), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1000&auto=format&fit=crop') center/cover no-repeat;">
+            <div class="hero-content" style="justify-content: center; align-items: center; text-align: center;">
+                <div class="logo-container" style="margin-bottom: 20px;">
+                    <img src="assets/img/logos/logo-huellas.png" alt="HUELLAS Hacienda Trail Run" class="logo-oficial" style="max-width: 300px;">
                 </div>
 
-                <div class="hero-bottom">
-                    <div class="date-badge">20 DIC 2026</div>
-                    <div class="distances">
-                        <span>5K</span>
-                        <span class="separator">|</span>
-                        <span>10K</span>
-                    </div>
+                <h1 style="font-family: var(--font-titulos); font-size: 4rem; color: var(--oro-terrenal); margin-bottom: 10px; line-height: 1;">¡SOLD OUT!</h1>
+                <h2 style="font-family: var(--font-textos); font-size: 1.2rem; color: var(--marfil-sendero); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 30px;">100% VENDIDO</h2>
 
-                    <div class="countdown" id="countdown">
-                        <div class="countdown-item">
-                            <span class="countdown-number" id="days">00</span>
-                            <span class="countdown-label">Días</span>
-                        </div>
-                        <div class="countdown-item">
-                            <span class="countdown-number" id="hours">00</span>
-                            <span class="countdown-label">Horas</span>
-                        </div>
-                        <div class="countdown-item">
-                            <span class="countdown-number" id="minutes">00</span>
-                            <span class="countdown-label">Min</span>
-                        </div>
-                        <div class="countdown-item">
-                            <span class="countdown-number" id="seconds">00</span>
-                            <span class="countdown-label">Seg</span>
-                        </div>
-                    </div>
+                <p style="font-size: 1.1rem; color: var(--marfil-sendero); max-width: 600px; margin-bottom: 30px; line-height: 1.6;">
+                    Queremos agradecer de todo corazón a cada persona que confió en este proyecto y agotó las inscripciones en tiempo récord. 
+                    Gracias a nuestros patrocinadores, clubes y a toda la comunidad por hacer posible que <strong>Huellas Hacienda Trail Run</strong> sea una realidad. 
+                    ¡Nos vemos el 20 de diciembre para dejar huella juntos!
+                </p>
 
-                    <a href="#inscripciones" class="btn-primary">INSCRIPCIONES ABIERTAS</a>
-                    <p class="tagline">"Más que una carrera, un camino que deja huella."</p>
-                </div>
+                <div class="date-badge" style="margin-bottom: 30px;">20 DIC 2026 · LA HACIENDA PARK</div>
             </div>
         </header>
 
-        <!-- =========================================
-             SECCIÓN 1.5: PATROCINADOR OFICIAL
-             ========================================= -->
-        <section class="patrocinador-oficial">
-            <div class="patrocinador-oficial-overlay"></div>
-            <div class="patrocinador-oficial-content">
-                <p class="patrocinador-oficial-label">PATROCINADOR OFICIAL</p>
-                <img src="assets/img/patrocinadores/la-hacienda-park.png" 
-                     alt="La Hacienda Park - Patrocinador Oficial" 
-                     class="patrocinador-oficial-logo">
-                <p class="patrocinador-oficial-nombre">LA HACIENDA PARK</p>
-                <p class="patrocinador-oficial-sub">Higuey · República Dominicana</p>
-            </div>
-        </section>
-
-        <!-- =========================================
-             SECCIÓN 1.6: BANNER PROMOCIONAL
-             ========================================= -->
-        <section class="banner-promocional">
-            <div class="container">
-                <a href="#inscripciones" class="banner-promo-link">
-                    <img src="assets/img/patrocinadores/banner-promocion.jpg" 
-                         alt="¡Inscríbete con descuento! Promoción por tiempo limitado" 
-                         class="banner-promo-img">
-                </a>
-            </div>
-        </section>
-
-        <!-- =========================================
-             SECCIÓN 3: LA RUTA
-             ========================================= -->
-        <section class="ruta">
-            <div class="container">
-                <h2 class="section-title light">LA RUTA</h2>
-                <p class="section-subtitle">Un recorrido natural en La Hacienda Park, Higuey, República Dominicana.</p>
-            </div>
-
-            <div class="carrusel-wrapper">
-                <button class="carrusel-arrow carrusel-arrow-prev" id="prevBtn" aria-label="Anterior">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="15 18 9 12 15 6"></polyline>
-                    </svg>
-                </button>
-
-                <div class="carrusel-viewport" id="carruselViewport">
-                    <div class="carrusel-track" id="carruselTrack"></div>
-                </div>
-
-                <button class="carrusel-arrow carrusel-arrow-next" id="nextBtn" aria-label="Siguiente">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="9 18 15 12 9 6"></polyline>
-                    </svg>
-                </button>
-            </div>
-
-            <div class="carrusel-progress">
-                <span class="carrusel-counter"><span id="currentSlide">01</span> / 17</span>
-            </div>
-
-            <div class="container">
-                <div class="ruta-detalles">
-                    <div class="detalle-item">
-                        <span class="detalle-icon">📍</span>
-                        <p>La Hacienda Park, Higuey</p>
-                    </div>
-                    <div class="detalle-item">
-                        <span class="detalle-icon">🥾</span>
-                        <p>Sendero natural y organizado</p>
-                    </div>
-                    <div class="detalle-item">
-                        <span class="detalle-icon">🌡️</span>
-                        <p>Clima tropical caribeño</p>
-                    </div>
-                    <div class="detalle-item">
-                        <span class="detalle-icon">🏔️</span>
-                        <p>Vistas a la cordillera</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- =========================================
-             SECCIÓN 4: MARCAS ALIADAS (PATROCINADORES)
-             ========================================= -->
+        <!-- SECCIÓN 2: PATROCINADORES -->
         <section class="sponsors">
             <div class="container">
-                <h2 class="section-title light">MARCAS ALIADAS</h2>
-                <p class="section-subtitle">Juntos hacemos que más personas dejen huella.</p>
+                <h2 class="section-title light">GRACIAS A NUESTROS PATROCINADORES</h2>
+                <p class="section-subtitle">Sin ustedes, este sueño no sería posible.</p>
 
                 <div class="sponsors-grid">
-                    <!-- Patrocinadores Principales (Abarcan 2 columnas cada uno) -->
+                    <!-- Patrocinadores Principales -->
                     <div class="sponsor-card sponsor-principal">
                         <div class="sponsor-logo">
                             <img src="assets/img/patrocinadores/mar-y-tierra.png" alt="Mar y Tierra">
@@ -214,7 +67,6 @@
                             <img src="assets/img/patrocinadores/coinsa-28.png" alt="COINSA 28">
                         </div>
                         <h3>COINSA 28</h3>
-                        <p class="sponsor-lema">Colaboradores Inmobiliarios Altagracianos</p>
                     </div>
 
                     <div class="sponsor-card">
@@ -259,7 +111,6 @@
                         <h3>Praga Hotel Boutique</h3>
                     </div>
 
-                    <!-- NUEVO PATROCINADOR -->
                     <div class="sponsor-card">
                         <div class="sponsor-logo">
                             <img src="assets/img/patrocinadores/manaury-celulares.png" alt="Manaury Celulares">
@@ -267,650 +118,110 @@
                         <h3>Manaury Celulares</h3>
                     </div>
                 </div>
-
-                <a href="https://wa.me/18492205138?text=Hola%2C%20quiero%20ser%20patrocinador%20de%20HUELLAS%20Hacienda%20Trail%20Run" 
-                   class="btn-sponsor" target="_blank" rel="noopener">
-                    QUIERO SER PATROCINADOR
-                </a>
             </div>
         </section>
 
-        <!-- =========================================
-             SECCIÓN 5: ELIGE TU COMUNIDAD
-             ========================================= -->
-        <section id="seleccionClub" class="seleccion-club">
+        <!-- SECCIÓN 3: CLUBES Y COMUNIDADES -->
+        <section class="seleccion-club" style="padding: 80px 20px;">
             <div class="container">
-                <p class="clubes-intro">PRIMER PASO</p>
-                <h2 class="section-title light">¿PERTENECES A UN CLUB?</h2>
-                <p class="section-subtitle">Selecciona tu club o comunidad aliada para continuar con tu inscripción.</p>
-
-                <a href="https://www.sdctickets.do/form/549" target="_blank" rel="noopener" class="banner-no-club">
-                    <div class="banner-no-club-icon">🏃‍♂️</div>
-                    <div class="banner-no-club-texto">
-                        <span class="banner-no-club-titulo">NO PERTENEZCO A NINGÚN CLUB</span>
-                        <span class="banner-no-club-sub">Inscríbete de forma individual aquí</span>
-                    </div>
-                    <div class="banner-no-club-arrow">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </div>
-                </a>
-
-                <p class="seleccion-club-label">— O SELECCIONA TU CLUB ALIADO —</p>
+                <h2 class="section-title light">GRACIAS A NUESTROS CLUBES</h2>
+                <p class="section-subtitle">Comunidades que se suman y dejan huella.</p>
 
                 <div class="clubes-grid" id="clubesGrid">
-                    <div class="club-card" data-club="Disciplina con Alma">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/disciplina-con-alma.png" alt="Disciplina con Alma">
-                        </div>
+                    <!-- Clubes -->
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/disciplina-con-alma.png" alt="Disciplina con Alma"></div>
                         <h3>Disciplina con Alma</h3>
-                        <p>Comunidad</p>
                     </div>
-
-                    <div class="club-card" data-club="Team J.S.F.">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/team-jsf.png" alt="Team J.S.F.">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/team-jsf.png" alt="Team J.S.F."></div>
                         <h3>Team J.S.F.</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Wao VFit Running Club">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/wao-vfit-running-club.png" alt="Wao VFit Running Club">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/wao-vfit-running-club.png" alt="Wao VFit Running Club"></div>
                         <h3>Wao VFit Running Club</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Point Runners Team">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/point-runners-team.png" alt="Point Runners Team">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/point-runners-team.png" alt="Point Runners Team"></div>
                         <h3>Point Runners Team</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="RF Experience">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/rf-experience.png" alt="RF Experience">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/rf-experience.png" alt="RF Experience"></div>
                         <h3>RF Experience</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Richard Coach">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/richard-coach.png" alt="Richard Coach">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/richard-coach.png" alt="Richard Coach"></div>
                         <h3>Richard Coach</h3>
-                        <p>Coach</p>
                     </div>
-
-                    <div class="club-card" data-club="Áurea Experience">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/aurea-experience.png" alt="Áurea Experience">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/aurea-experience.png" alt="Áurea Experience"></div>
                         <h3>Áurea Experience</h3>
-                        <p>Comunidad</p>
                     </div>
-
-                    <div class="club-card" data-club="CF26 Running Aventureras">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/cf-running.png" alt="CF26 Running Aventureras">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/cf-running.png" alt="CF26 Running Aventureras"></div>
                         <h3>CF26 Running Aventureras</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Motivación by Nallelyfit">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/motivacion-by-nallelyfit.png" alt="Motivación by Nallelyfit">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/motivacion-by-nallelyfit.png" alt="Motivación by Nallelyfit"></div>
                         <h3>Motivación by Nallelyfit</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Los Runners de La Ceiba">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/los-runners-de-la-ceiba.png" alt="Los Runners de La Ceiba">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/los-runners-de-la-ceiba.png" alt="Los Runners de La Ceiba"></div>
                         <h3>Los Runners de La Ceiba</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Higüey Runners Club">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/higuey-runners-club.png" alt="Higüey Runners Club">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/higuey-runners-club.png" alt="Higüey Runners Club"></div>
                         <h3>Higüey Runners Club</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Cazadores del Amanecer">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/cazadores-del-amanecer.png" alt="Cazadores del Amanecer">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/cazadores-del-amanecer.png" alt="Cazadores del Amanecer"></div>
                         <h3>Cazadores del Amanecer</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Team JP Runner">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/team-jp-runner.png" alt="Team JP Runner">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/team-jp-runner.png" alt="Team JP Runner"></div>
                         <h3>Team JP Runner</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="RRC Club">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/rrc-club.png" alt="RRC Club">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/rrc-club.png" alt="RRC Club"></div>
                         <h3>RRC Club</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Kairos Hybrid Club">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/kairos-hybrid-club.png" alt="Kairos Hybrid Club">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/kairos-hybrid-club.png" alt="Kairos Hybrid Club"></div>
                         <h3>Kairos Hybrid Club</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Marua">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/marua.png" alt="Marua">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/marua.png" alt="Marua"></div>
                         <h3>Marua</h3>
-                        <p>Comunidad</p>
                     </div>
-
-                    <div class="club-card" data-club="Club de Running Nisibón">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/club-de-running-nisibon.png" alt="Club de Running Nisibón">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/club-de-running-nisibon.png" alt="Club de Running Nisibón"></div>
                         <h3>Club de Running Nisibón</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Amigas X+">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/amigas-x+.png" alt="Amigas X+">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/amigas-x+.png" alt="Amigas X+"></div>
                         <h3>Amigas X+</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="La Hacienda Park">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/la-hacienda-park.png" alt="La Hacienda Park">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/la-hacienda-park.png" alt="La Hacienda Park"></div>
                         <h3>La Hacienda Park</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Miches Running Club">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/miches-running-club.png" alt="Miches Running Club">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/miches-running-club.png" alt="Miches Running Club"></div>
                         <h3>Miches Running Club</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="El Cedro Running">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/el-cedro-running.png" alt="El Cedro Running">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/el-cedro-running.png" alt="El Cedro Running"></div>
                         <h3>El Cedro Running</h3>
-                        <p>Club</p>
                     </div>
-
-                    <div class="club-card" data-club="Sabana de la Mar Running">
-                        <div class="club-logo">
-                            <img src="assets/img/clubes/sabana-de-la-mar-running.png" alt="Sabana de la Mar Running">
-                        </div>
+                    <div class="club-card">
+                        <div class="club-logo"><img src="assets/img/clubes/sabana-de-la-mar-running.png" alt="Sabana de la Mar Running"></div>
                         <h3>Sabana de la Mar Running</h3>
-                        <p>Club</p>
-                    </div>
-                </div>
-
-                <a href="https://wa.me/18492205138?text=Hola%2C%20quiero%20que%20mi%20club%20o%20comunidad%20sea%20aliada%20de%20HUELLAS%20Hacienda%20Trail%20Run" 
-                   class="btn-club" target="_blank" rel="noopener">
-                    QUIERO SER ALIADO
-                </a>
-            </div>
-        </section>
-
-        <!-- =========================================
-             SECCIÓN 6: ELIGE TU RETO (PRECIOS)
-             ========================================= -->
-        <section id="inscripciones" class="pricing">
-            <div class="container">
-                <h2 class="section-title dark">ELIGE TU RETO</h2>
-                <p class="section-subtitle dark">Cupos limitados. Inscripciones abiertas.</p>
-
-                <div class="cards-container">
-                    <div class="card">
-                        <div class="card-header">
-                            <div class="card-icon">🌿</div>
-                            <h3>5K</h3>
-                            <p>TU PRIMERA HUELLA</p>
-                        </div>
-                        <div class="card-body">
-                            <p class="price">RD$ 1,600</p>
-                            
-                            <ul class="benefits">
-                                <li>👕 Camiseta oficial</li>
-                                <li>🏅 Medalla finisher</li>
-                                <li>🎁 Kit del participante</li>
-                                <li>💧 Hidratación y frutas</li>
-                                <li>📸 Acceso a fotos profesionales</li>
-                                <li>✨ Experiencia única</li>
-                            </ul>
-                            
-                            <button class="btn-card" data-distancia="5K">INSCRIBIRME</button>
-                            <p class="card-footer-text">5 km para correr, explorar y conectar.</p>
-                        </div>
-                    </div>
-
-                    <div class="card featured">
-                        <div class="card-badge">MÁS POPULAR</div>
-                        <div class="card-header">
-                            <div class="card-icon">🏆</div>
-                            <h3>10K</h3>
-                            <p>UN RETO MÁS GRANDE</p>
-                        </div>
-                        <div class="card-body">
-                            <p class="price">RD$ 1,800</p>
-                            
-                            <ul class="benefits">
-                                <li>👕 Camiseta oficial</li>
-                                <li>🏅 Medalla finisher</li>
-                                <li>🎁 Kit del participante</li>
-                                <li>💧 Hidratación y frutas</li>
-                                <li>📸 Acceso a fotos profesionales</li>
-                                <li>✨ Experiencia única</li>
-                            </ul>
-                            
-                            <button class="btn-card featured-btn" data-distancia="10K">INSCRIBIRME</button>
-                            <p class="card-footer-text">10 km para explorar, superarte y trascender.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="pricing-footer">
-                    <p>🌿 RUTA NATURAL EN LA HACIENDA PARK</p>
-                    <p>🌳 ENTORNO SEGURO Y ORGANIZADO</p>
-                    <p>👥 PARA TODOS LOS NIVELES</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- =========================================
-             SECCIÓN 7: PREMIACIÓN
-             ========================================= -->
-        <section class="premiacion">
-            <div class="container">
-                <div class="premiacion-intro">
-                    <span class="premiacion-icon">🏆</span>
-                    <p class="premiacion-label">RECONOCIMIENTO A LOS MEJORES</p>
-                    <h2 class="section-title light">PREMIACIÓN</h2>
-                    <p class="section-subtitle">Los primeros tres lugares de cada distancia reciben premio en efectivo.</p>
-                </div>
-
-                <div class="premiacion-grid">
-                    <div class="premiacion-card">
-                        <div class="premiacion-card-header">
-                            <span class="premiacion-distancia">5K</span>
-                        </div>
-                        <div class="premiacion-lista">
-                            <div class="premiacion-item primero">
-                                <span class="premiacion-medalla">🥇</span>
-                                <div class="premiacion-info">
-                                    <span class="premiacion-puesto">1er Lugar</span>
-                                    <span class="premiacion-monto">RD$$$$$</span>
-                                </div>
-                            </div>
-                            <div class="premiacion-item segundo">
-                                <span class="premiacion-medalla">🥈</span>
-                                <div class="premiacion-info">
-                                    <span class="premiacion-puesto">2do Lugar</span>
-                                    <span class="premiacion-monto">RD$$$$$</span>
-                                </div>
-                            </div>
-                            <div class="premiacion-item tercero">
-                                <span class="premiacion-medalla">🥉</span>
-                                <div class="premiacion-info">
-                                    <span class="premiacion-puesto">3er Lugar</span>
-                                    <span class="premiacion-monto">RD$$$$$</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="premiacion-card destacada">
-                        <div class="premiacion-card-header">
-                            <span class="premiacion-distancia">10K</span>
-                        </div>
-                        <div class="premiacion-lista">
-                            <div class="premiacion-item primero">
-                                <span class="premiacion-medalla">🥇</span>
-                                <div class="premiacion-info">
-                                    <span class="premiacion-puesto">1er Lugar</span>
-                                    <span class="premiacion-monto">RD$$$$$</span>
-                                </div>
-                            </div>
-                            <div class="premiacion-item segundo">
-                                <span class="premiacion-medalla">🥈</span>
-                                <div class="premiacion-info">
-                                    <span class="premiacion-puesto">2do Lugar</span>
-                                    <span class="premiacion-monto">RD$$$$$</span>
-                                </div>
-                            </div>
-                            <div class="premiacion-item tercero">
-                                <span class="premiacion-medalla">🥉</span>
-                                <div class="premiacion-info">
-                                    <span class="premiacion-puesto">3er Lugar</span>
-                                    <span class="premiacion-monto">RD$$$$$</span>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- =========================================
-             SECCIÓN 8: EXPERIENCIA
-             ========================================= -->
-        <section class="experiencia">
-            <div class="container">
-                <div class="experiencia-intro">
-                    <p class="experiencia-label">MUCHO MÁS QUE CORRER</p>
-                    <h2 class="section-title light">LA EXPERIENCIA</h2>
-                    <p class="section-subtitle">Después de la carrera, la celebración continúa.</p>
-                </div>
-
-                <div class="experiencia-grid">
-                    <div class="experiencia-card">
-                        <span class="experiencia-icon">🎧</span>
-                        <h3>Música DJ</h3>
-                        <p>Ambiente con DJ en vivo durante todo el evento.</p>
-                    </div>
-                    <div class="experiencia-card">
-                        <span class="experiencia-icon">💦</span>
-                        <h3>Espuma Party</h3>
-                        <p>Zona de espuma para celebrar después de la meta.</p>
-                    </div>
-                    <div class="experiencia-card">
-                        <span class="experiencia-icon">🎁</span>
-                        <h3>Rifas</h3>
-                        <p>Sorteos y premios para los participantes.</p>
-                    </div>
-                    <div class="experiencia-card">
-                        <span class="experiencia-icon">✨</span>
-                        <h3>Muchas Sorpresas</h3>
-                        <p>Y mucho más para que vivas una experiencia única.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- =========================================
-             SECCIÓN 9: FORMULARIO DE INSCRIPCIÓN
-             ========================================= -->
-        <section id="formulario" class="formulario hidden-section">
-            <div class="container">
-                <div class="form-intro">
-                    <span class="form-leaf">🌿</span>
-                    <p class="form-intro-label">DATOS PARA REALIZAR TU</p>
-                    <h2 class="form-intro-title">INSCRIPCIÓN</h2>
-                    <p class="form-intro-sub">— TU HUELLA COMIENZA AQUÍ —</p>
-                </div>
-
-                <form id="inscripcionForm" class="inscripcion-form" novalidate>
-                    
-                    <div class="form-field form-club-seleccionado">
-                        <label>Yo Soy:</label>
-                        <div class="club-seleccionado-box">
-                            <div class="club-seleccionado-logo-wrap">
-                                <img id="clubSeleccionadoLogo" 
-                                     src="" 
-                                     alt="Logo del club" 
-                                     class="club-seleccionado-logo">
-                            </div>
-                            <div class="club-seleccionado-info">
-                                <span id="clubSeleccionadoNombre" class="club-seleccionado-nombre">—</span>
-                                <span class="club-seleccionado-tipo">Club Aliado</span>
-                            </div>
-                            <button type="button" id="btnCambiarClub" class="btn-cambiar-club">CAMBIAR</button>
-                        </div>
-                    </div>
-
-                    <div class="form-field">
-                        <label for="nombre">Nombre completo *</label>
-                        <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan Pérez">
-                    </div>
-
-                    <div class="form-row">
-                        <div class="form-field">
-                            <label for="cedula">Cédula / ID *</label>
-                            <input type="text" id="cedula" name="cedula" required placeholder="000-0000000-0">
-                        </div>
-                        <div class="form-field">
-                            <label for="edad">Edad *</label>
-                            <input type="number" id="edad" name="edad" required min="15" max="99" placeholder="00">
-                        </div>
-                    </div>
-
-                    <div class="form-row">
-                        <div class="form-field">
-                            <label for="telefono">Teléfono / WhatsApp *</label>
-                            <input type="tel" id="telefono" name="telefono" required placeholder="849-000-0000">
-                        </div>
-                        <div class="form-field">
-                            <label for="email">Email *</label>
-                            <input type="email" id="email" name="email" required placeholder="correo@email.com">
-                        </div>
-                    </div>
-
-                    <div class="form-field">
-                        <label>Distancia *</label>
-                        <div class="radio-group">
-                            <label class="radio-option">
-                                <input type="radio" name="distancia" value="5K" required>
-                                <span class="radio-box">5K</span>
-                            </label>
-                            <label class="radio-option">
-                                <input type="radio" name="distancia" value="10K" required>
-                                <span class="radio-box">10K</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <div class="form-field">
-                        <label>Talla de camiseta *</label>
-                        <div class="radio-group radio-group-tallas">
-                            <label class="radio-option"><input type="radio" name="talla" value="S" required><span class="radio-box">S</span></label>
-                            <label class="radio-option"><input type="radio" name="talla" value="M" required><span class="radio-box">M</span></label>
-                            <label class="radio-option"><input type="radio" name="talla" value="L" required><span class="radio-box">L</span></label>
-                        </div>
-                    </div>
-
-                    <!-- TRANSPORTE GRATUITO Y SUS OPCIONES -->
-                    <div class="form-field form-transporte">
-                        <label class="transporte-label">
-                            <input type="checkbox" id="transporte" name="transporte" value="Sí">
-                            <span class="transporte-box"></span>
-                            <span class="transporte-texto">
-                                <strong>🚌 Quiero transporte <span class="texto-gratis">GRATIS</span></strong>
-                                <span class="transporte-detalle">
-                                    <strong>¡Cupos Limitados!</strong> (Sujeto a disponibilidad).
-                                </span>
-                            </span>
-                        </label>
-
-                        <!-- Opciones de salida ocultas por defecto -->
-                        <div id="opcionesTransporte" class="opciones-transporte hidden-section">
-                            <p class="opciones-transporte-title">Selecciona tu punto de salida *</p>
-                            
-                            <div class="radio-group-transporte">
-                                <label class="radio-option radio-transporte">
-                                    <input type="radio" name="punto_salida" value="6:00 am - Parqueo Basílica de Higüey">
-                                    <span class="radio-box">6:00 am - Parqueo Basílica de Higüey</span>
-                                </label>
-                                <label class="radio-option radio-transporte">
-                                    <input type="radio" name="punto_salida" value="4:50 am - Bomba Total Cruce de Coco Bongo (frente al Bravo de Bávaro)">
-                                    <span class="radio-box">4:50 am - Bomba Total Cruce de Coco Bongo (frente al Bravo de Bávaro)</span>
-                                </label>
-                                <label class="radio-option radio-transporte">
-                                    <input type="radio" name="punto_salida" value="5:20 am - Plaza del Ayuntamiento Verón">
-                                    <span class="radio-box">5:20 am - Plaza del Ayuntamiento Verón</span>
-                                </label>
-                                <label class="radio-option radio-transporte">
-                                    <input type="radio" name="punto_salida" value="5:50 am - La Otra Banda, Letrero de la Entrada">
-                                    <span class="radio-box">5:50 am - La Otra Banda, Letrero de la Entrada</span>
-                                </label>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="form-section-title">Contacto de emergencia</div>
-
-                    <div class="form-row">
-                        <div class="form-field">
-                            <label for="emergencia-nombre">Nombre *</label>
-                            <input type="text" id="emergencia-nombre" name="emergencia-nombre" required placeholder="Nombre completo">
-                        </div>
-                        <div class="form-field">
-                            <label for="emergencia-telefono">Teléfono *</label>
-                            <input type="tel" id="emergencia-telefono" name="emergencia-telefono" required placeholder="849-000-0000">
-                        </div>
-                    </div>
-
-                    <div class="form-field">
-                        <label for="condiciones">Condiciones médicas / Alergias (opcional)</label>
-                        <textarea id="condiciones" name="condiciones" rows="3" placeholder="Indica cualquier condición médica relevante o escribe 'Ninguna'"></textarea>
-                    </div>
-
-                    <div class="form-checkbox">
-                        <label class="checkbox-wrapper">
-                            <input type="checkbox" id="terminos" name="terminos" required>
-                            <span class="custom-checkbox"></span>
-                            <span class="checkbox-label-text">Acepto que los datos proporcionados son correctos y acepto participar bajo mi propia responsabilidad.</span>
-                        </label>
-                    </div>
-
-                    <button type="submit" class="btn-submit">
-                        <span>CONTINUAR AL PAGO</span>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </button>
-                </form>
-            </div>
-        </section>
-
-        <!-- =========================================
-             SECCIÓN 10: INFORMACIÓN DE PAGO
-             ========================================= -->
-        <section id="pago" class="pago hidden-section">
-            <div class="container">
-                <div class="pago-intro">
-                    <span class="pago-icon">💳</span>
-                    <h2 class="section-title light">INFORMACIÓN DE PAGO</h2>
-                    <p class="section-subtitle">Realiza tu transferencia bancaria y luego envía tu comprobante por WhatsApp.</p>
-                    
-                    <div class="pago-resumen" id="pagoResumen"></div>
-                </div>
-
-                <div class="pago-titular">
-                    <p class="titular-label">Titular de las cuentas</p>
-                    <p class="titular-nombre">Melissa García Durán</p>
-                    <p class="titular-cedula">Cédula: 402-1248639-9</p>
-                    <p class="titular-tipo">Cuentas de ahorro</p>
-                </div>
-
-                <div class="pago-cuentas">
-                    <div class="cuenta-card">
-                        <div class="cuenta-logo">
-                            <img src="assets/img/bancos/popular.png" alt="Banco Popular" class="banco-logo-img">
-                            <span class="cuenta-banco">POPULAR</span>
-                            <span class="cuenta-slogan">Siempre a tu lado</span>
-                        </div>
-                        <div class="cuenta-info">
-                            <p class="cuenta-label">Cuenta de Ahorro</p>
-                            <p class="cuenta-numero">860289578</p>
-                            <p class="cuenta-titular-label">Titular</p>
-                            <p class="cuenta-titular">Melissa García Durán</p>
-                        </div>
-                        <button class="btn-copiar" data-copiar="860289578">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                            </svg>
-                            COPIAR NÚMERO
-                        </button>
-                    </div>
-
-                    <div class="cuenta-card">
-                        <div class="cuenta-logo">
-                            <img src="assets/img/bancos/banreservas.png" alt="Banreservas" class="banco-logo-img">
-                            <span class="cuenta-banco">BANRESERVAS</span>
-                            <span class="cuenta-slogan">El banco de los dominicanos</span>
-                        </div>
-                        <div class="cuenta-info">
-                            <p class="cuenta-label">Cuenta de Ahorro</p>
-                            <p class="cuenta-numero">9609892921</p>
-                            <p class="cuenta-titular-label">Titular</p>
-                            <p class="cuenta-titular">Melissa García Durán</p>
-                        </div>
-                        <button class="btn-copiar" data-copiar="9609892921">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                            </svg>
-                            COPIAR NÚMERO
-                        </button>
-                    </div>
-                </div>
-
-                <div class="pago-comentario">
-                    <div class="comentario-icon">📝</div>
-                    <div class="comentario-texto">
-                        <p class="comentario-titulo"><strong>IMPORTANTE: En el comentario del depósito</strong></p>
-                        <p>coloca tu <strong>número de cédula</strong> para identificar tu pago.</p>
-                        <p class="comentario-ejemplo">Ejemplo: <em>402-1234567-8</em></p>
-                    </div>
-                </div>
-
-                <div class="pago-instrucciones">
-                    <div class="instruccion-icon">📋</div>
-                    <div class="instruccion-texto">
-                        <p><strong>Después de realizar el pago,</strong></p>
-                        <p>envía tu comprobante de pago por WhatsApp para validar tu inscripción.</p>
-                    </div>
-                </div>
-
-                <a href="#" id="btnEnviarComprobante" class="btn-whatsapp-pago" target="_blank" rel="noopener">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-                    </svg>
-                    <span>ENVIAR COMPROBANTE POR WHATSAPP</span>
-                </a>
-
-                <p class="pago-gracias">¡¡Gracias por ser parte! 🌿</p>
-            </div>
-        </section>
-
-        <!-- =========================================
-             FOOTER
-             ========================================= -->
+        <!-- FOOTER -->
         <footer>
             <div class="container">
                 <div class="footer-brand">
@@ -926,33 +237,19 @@
                 <div class="social-links">
                     <a href="https://instagram.com/huellashaciendatrailrun" target="_blank">Instagram</a>
                     <a href="https://facebook.com/huellashaciendatrailrun" target="_blank">Facebook</a>
-                    <a href="https://wa.me/18492205138" target="_blank">WhatsApp</a>
                 </div>
             </div>
         </footer>
 
-        <!-- =========================================
-             PATROCINADOR OFICIAL - MARCA DE AGUA FIJA
-             ========================================= -->
-        <a href="https://www.instagram.com/lahaciendapark/" 
-           class="patrocinador-watermark" 
-           target="_blank" 
-           rel="noopener"
-           aria-label="La Hacienda Park - Patrocinador Oficial">
-            <span class="patrocinador-watermark-label">PATROCINADOR OFICIAL</span>
-            <img src="assets/img/patrocinadores/la-hacienda-park.png" 
-                 alt="La Hacienda Park" 
-                 class="patrocinador-watermark-img">
-        </a>
-
+        <!-- BOTÓN FLOTANTE DE WHATSAPP -->
         <a href="https://wa.me/18492205138?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20HUELLAS%20Hacienda%20Trail%20Run" 
            class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
             <svg viewBox="0 0 24 24" fill="currentColor">
                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
             </svg>
         </a>
+
     </div>
 
-    <script src="js/script.js"></script>
 </body>
 </html>
