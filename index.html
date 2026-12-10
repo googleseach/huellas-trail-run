@@ -12,7 +12,6 @@
     
     <link rel="stylesheet" href="css/styles.css">
     
-    <!-- Estilos específicos para esta landing page -->
     <style>
         /* Animaciones del Hero */
         @keyframes fadeInUp {
@@ -23,6 +22,46 @@
         .delay-1 { animation-delay: 0.2s; }
         .delay-2 { animation-delay: 0.4s; }
         .delay-3 { animation-delay: 0.6s; }
+
+        /* SOLD OUT en Rojo con Borde Iluminado */
+        .titulo-soldout {
+            font-family: var(--font-titulos);
+            font-size: 5.5rem;
+            margin-bottom: 5px;
+            line-height: 1;
+            font-weight: 700;
+            color: #D32F2F; /* Rojo vibrante */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            
+            /* Efecto de borde iluminado y sombra */
+            text-shadow: 
+                0 0 5px rgba(211, 47, 47, 0.6),
+                0 0 15px rgba(211, 47, 47, 0.8),
+                0 0 30px rgba(211, 47, 47, 1),
+                0 0 50px rgba(211, 47, 47, 0.5),
+                0 0 10px var(--oro-terrenal); /* Toque dorado */
+            
+            /* Animación de pulso de luz */
+            animation: brilloRojo 2.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes brilloRojo {
+            0% { 
+                text-shadow: 
+                    0 0 5px rgba(211, 47, 47, 0.4),
+                    0 0 15px rgba(211, 47, 47, 0.6),
+                    0 0 25px rgba(211, 47, 47, 0.8),
+                    0 0 10px var(--oro-terrenal);
+            }
+            100% { 
+                text-shadow: 
+                    0 0 10px rgba(211, 47, 47, 0.8),
+                    0 0 25px rgba(211, 47, 47, 1),
+                    0 0 50px rgba(211, 47, 47, 1),
+                    0 0 15px var(--oro-terrenal);
+            }
+        }
 
         /* Badge 100% Vendido */
         .badge-soldout {
@@ -74,7 +113,6 @@
             transform: scale(1.02);
         }
         
-        /* Animación de fondo del banner */
         @keyframes latidoFondo {
             0% { box-shadow: 0 -5px 20px rgba(37, 211, 102, 0.4); }
             50% { box-shadow: 0 -5px 35px rgba(37, 211, 102, 0.8); }
@@ -87,24 +125,21 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            /* Animación propia para el ícono */
             animation: latidoIcono 2s infinite;
         }
         
         .whatsapp-banner-icono svg {
-            width: 45px; /* Tamaño aumentado */
+            width: 45px;
             height: 45px;
             fill: white;
-            /* Resplandor blanco y verde */
             filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.8)) 
                     drop-shadow(0 0 15px rgba(37, 211, 102, 0.9));
             transition: transform 0.3s ease;
         }
 
-        /* Latido exclusivo para el ícono */
         @keyframes latidoIcono {
             0% { transform: scale(1); }
-            50% { transform: scale(1.15); } /* Crece un 15% */
+            50% { transform: scale(1.15); }
             100% { transform: scale(1); }
         }
 
@@ -127,8 +162,8 @@
                 padding-top: 40px !important;
                 padding-bottom: 40px !important;
             }
-            .hero-content h1 {
-                font-size: 3.5rem !important;
+            .titulo-soldout {
+                font-size: 3.8rem !important; /* Ajuste del SOLD OUT en móvil */
             }
             .hero-content p {
                 font-size: 1rem !important;
@@ -146,7 +181,7 @@
                 padding: 12px 15px;
             }
             .whatsapp-banner-icono svg {
-                width: 38px; /* Tamaño ajustado para celular */
+                width: 38px;
                 height: 38px;
             }
             .whatsapp-banner-icono {
@@ -163,16 +198,13 @@
                 padding: 0 15px;
             }
             footer {
-                padding-bottom: 120px !important; /* Más espacio por el ícono más grande */
+                padding-bottom: 120px !important;
             }
         }
     </style>
 </head>
 <body>
 
-    <!-- =========================================
-         CONTENIDO PRINCIPAL (LANDING DE AGRADECIMIENTO)
-         ========================================= -->
     <div id="contenidoPrincipal" class="contenido-principal">
 
         <!-- SECCIÓN 1: HERO DE AGRADECIMIENTO -->
@@ -183,9 +215,10 @@
                     <img src="assets/img/logos/logo-huellas.png" alt="HUELLAS Hacienda Trail Run" class="logo-oficial" style="max-width: 250px;">
                 </div>
 
-                <h1 class="texto-brillo anim-fade-up delay-2" style="font-family: var(--font-titulos); font-size: 4.5rem; margin-bottom: 5px; line-height: 1; font-weight: 700; color: var(--marfil-sendero);">¡SOLD OUT!</h1>
+                <!-- Título SOLD OUT Modificado -->
+                <h1 class="titulo-soldout anim-fade-up delay-2">¡SOLD OUT!</h1>
                 
-                <!-- Etiqueta 100% Vendido con protagonismo -->
+                <!-- Etiqueta 100% Vendido -->
                 <div class="badge-soldout anim-fade-up delay-2">100% VENDIDO</div>
 
                 <p class="anim-fade-up delay-3" style="font-size: 1.15rem; color: var(--marfil-sendero); max-width: 650px; margin-bottom: 30px; line-height: 1.8; font-weight: 300;">
@@ -208,75 +241,44 @@
                 </p>
 
                 <div class="sponsors-grid">
-                    <!-- Patrocinadores Principales -->
                     <div class="sponsor-card sponsor-principal">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/mar-y-tierra.png" alt="Mar y Tierra">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/mar-y-tierra.png" alt="Mar y Tierra"></div>
                         <h3>Mar y Tierra</h3>
                     </div>
-
                     <div class="sponsor-card sponsor-principal">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/shellfish-del-caribe-srl.png" alt="Shellfish del Caribe SRL">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/shellfish-del-caribe-srl.png" alt="Shellfish del Caribe SRL"></div>
                         <h3>Shellfish del Caribe SRL</h3>
                     </div>
-
-                    <!-- Patrocinadores Secundarios -->
                     <div class="sponsor-card">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/coinsa-28.png" alt="COINSA 28">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/coinsa-28.png" alt="COINSA 28"></div>
                         <h3>COINSA 28</h3>
                     </div>
-
                     <div class="sponsor-card">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/suplidora-la-hoz.png" alt="Suplidora La Hoz">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/suplidora-la-hoz.png" alt="Suplidora La Hoz"></div>
                         <h3>Suplidora La Hoz</h3>
                     </div>
-
                     <div class="sponsor-card">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/servi-dental-plus.png" alt="Servi Dental Plus">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/servi-dental-plus.png" alt="Servi Dental Plus"></div>
                         <h3>Servi Dental Plus</h3>
                     </div>
-
                     <div class="sponsor-card">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/kaelus-rooftop.png" alt="Kaelus Rooftop">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/kaelus-rooftop.png" alt="Kaelus Rooftop"></div>
                         <h3>Kaelus Rooftop</h3>
                     </div>
-
                     <div class="sponsor-card">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/cafe-milita.png" alt="Café Milita">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/cafe-milita.png" alt="Café Milita"></div>
                         <h3>Café Milita</h3>
                     </div>
-
                     <div class="sponsor-card">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/efaia-renew-spa.png" alt="Efaia Renew Spa">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/efaia-renew-spa.png" alt="Efaia Renew Spa"></div>
                         <h3>Efaia Renew Spa</h3>
                     </div>
-
                     <div class="sponsor-card">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/praga-hotel-boutique.png" alt="Praga Hotel Boutique">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/praga-hotel-boutique.png" alt="Praga Hotel Boutique"></div>
                         <h3>Praga Hotel Boutique</h3>
                     </div>
-
                     <div class="sponsor-card">
-                        <div class="sponsor-logo">
-                            <img src="assets/img/patrocinadores/manaury-celulares.png" alt="Manaury Celulares">
-                        </div>
+                        <div class="sponsor-logo"><img src="assets/img/patrocinadores/manaury-celulares.png" alt="Manaury Celulares"></div>
                         <h3>Manaury Celulares</h3>
                     </div>
                 </div>
@@ -292,7 +294,6 @@
                 </p>
 
                 <div class="clubes-grid" id="clubesGrid">
-                    <!-- Clubes -->
                     <div class="club-card">
                         <div class="club-logo"><img src="assets/img/clubes/disciplina-con-alma.png" alt="Disciplina con Alma"></div>
                         <h3>Disciplina con Alma</h3>
@@ -405,7 +406,7 @@
             </div>
         </footer>
 
-        <!-- BANNER FLOTANTE DE WHATSAPP CON ANIMACIÓN DE LATIDO -->
+        <!-- BANNER FLOTANTE DE WHATSAPP -->
         <a href="https://wa.me/18492205138?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20HUELLAS%20Hacienda%20Trail%20Run" 
            class="whatsapp-banner-flotante" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
             <div class="whatsapp-banner-icono">
